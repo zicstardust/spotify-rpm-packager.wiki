@@ -165,7 +165,8 @@ sudo dnf install spotify-client
 
 ### Making environment variables persistent
 
-Below is an example spotify.env file that defines the environment variables WAYLAND_DISPLAY
+Below is an example spotify.env file that defines the environment variables WAYLAND_DISPLAY.
+
 `~/.config/spotify/spotify.env`
 ```conf
 # This line will be ignored.
@@ -198,7 +199,7 @@ sudo dnf install epel-release
 
 Enable built-in FFMPEG Libraries on RPM build (`BUILTIN_FFMPEG`=true)
 
-
+#### Alternative:
 - Enable [rpmfusion-free](https://rpmfusion.org/Configuration)
 - Install compat-ffmpeg4 and ffmpeg-libs:
 ```sh
