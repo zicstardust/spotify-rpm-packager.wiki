@@ -11,14 +11,14 @@ This package includes enhancements and fixes compared to the official .DEB:
 - Scalable desktop icon
 - Defaults flags and environment variables to improve Fedora/RHEL compatibility
 
-## Container
+# Container
 
 ### Tags
 
-| Tag | Description | Base Image | Architectures |
-| :----: |--- | :----: | :----: |
-| [`latest`](https://github.com/zicstardust/spotify-rpm-packager/blob/main/Dockerfile) | Default Tag | Alma Linux | amd64 |
-| [`multiarch`](https://github.com/zicstardust/spotify-rpm-packager/blob/main/Dockerfile.multiarch) | Multiarch container support.<br> Attention: The container supports others architectures, but the generated RPM is only for amd64. | Fedora | amd64 <br> arm64 <br> ppc64le <br> s390x |
+| Tag | Description |
+| :----: |--- |
+| [`latest`](https://github.com/zicstardust/spotify-rpm-packager/blob/main/dockerfile) | Default Tag |
+
 
 ### Registries
 | Registry | Full image name | Description |
@@ -26,6 +26,14 @@ This package includes enhancements and fixes compared to the official .DEB:
 | [`docker.io`](https://hub.docker.com/r/zicstardust/spotify-rpm-packager) | `docker.io/zicstardust/spotify-rpm-packager` | Docker Hub |
 | [`ghcr.io`](https://github.com/zicstardust/spotify-rpm-packager/pkgs/container/spotify-rpm-packager) | `ghcr.io/zicstardust/spotify-rpm-packager` | GitHub |
 
+
+### Supported Architectures
+| Architecture | Available | Tag |
+| :----: | :----: | ---- |
+| amd64 | ✅ | latest |
+| arm64 | ✅ | latest |
+| ppc64le | ✅ | latest |
+| s390x | ✅ | latest |
 
 ## Usage
 ### Compose
