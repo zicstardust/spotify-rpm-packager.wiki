@@ -11,9 +11,6 @@ This package includes enhancements and fixes compared to the official .DEB:
 - Scalable desktop icon
 - Defaults flags and environment variables to improve Fedora/RHEL compatibility
 
-
-[GitHub](https://github.com/zicstardust/spotify-rpm-packager)
-
 ## Container
 
 ### Tags
@@ -96,14 +93,11 @@ If they do not exist, a new key will be created and exported to the `/gpg-key/pr
 
 ## Usage Repository Web Server
 
-
-
-
 Recommended to use a proxy with https.
 
 ### .repo File Exemple (with GPG)
 
-#### `/etc/yum.repos.d/spotify.repo`
+`/etc/yum.repos.d/spotify.repo`
 ``` conf
 [spotify]
 name=Spotify Unofficial Repository - Stable - x86_64
@@ -141,44 +135,32 @@ gpgkey=http://127.0.0.1/gpg
 sudo dnf install spotify-client
 ```
 
-
 ## Usage flags and environment variables persistent
-
-
 
 
 ### Making environment variables persistent
 
-Flag file `~/.config/spotify/spotify.env`
-
 Below is an example spotify.env file that defines the environment variables WAYLAND_DISPLAY
+`~/.config/spotify/spotify.env`
 ```conf
-
-~/.config/spotify/spotify.env
-
 # This line will be ignored.
 WAYLAND_DISPLAY=
 ```
 
 ### Making flags persistent
 
-Flag file `~/.config/spotify/spotify-flags.conf`
-
 Below is an example spotify-flags.conf file that defines the flags --force-device-scale-factor:
+
+`~/.config/spotify/spotify-flags.conf`
 ```conf
-
-~/.config/spotify/spotify-flags.conf
-
 # This line will be ignored.
 --force-device-scale-factor=1.5
 ```
 
 
-
 ## Common Issues
 
 ### Dependencies not found in EL 10 (RHEL, Almalinux, Oracle Linux, Rocky Linux, etc)
-
 
 
 It is necessary to activate the EPEL repository.
@@ -187,15 +169,9 @@ It is necessary to activate the EPEL repository.
 sudo dnf install epel-release
 ```
 
-
 ### Local files don't play
 
-
-
 Enable built-in FFMPEG Libraries on RPM build (`BUILTIN_FFMPEG`=true)
-
-
-<summary> Or alternative: </summary>
 
 
 - Enable [rpmfusion-free](https://rpmfusion.org/Configuration)
@@ -204,37 +180,25 @@ Enable built-in FFMPEG Libraries on RPM build (`BUILTIN_FFMPEG`=true)
 sudo dnf install compat-ffmpeg4 ffmpeg-libs --allowerasing
 ```
 
-
-
-
 ### No themed window bar in the GNOME desktop environment on Wayland
 
+To fix this, add the following lines to the Flag file:
 
-
-To fix this, add the following lines to the Flag file `~/.config/spotify/spotify-flags.conf`
-
+`~/.config/spotify/spotify-flags.conf`
 ```conf
 --ozone-platform=x11
 --disable-features=UseOzonePlatform
 ```
 
-
-
-
-
-
 ### Incorrect device scaling factor
 
+Add `--force-device-scale-factor` to the flags file. Default value is `1`.
 
-
-Add `--force-device-scale-factor` to the flags file in `~/.config/spotify/spotify-flags.conf`.
-
-Default value is `1`.
+`~/.config/spotify/spotify-flags.conf`
 ```conf
 #exemple scale factor 1.5
 --force-device-scale-factor=1.5
 ```
-
 
 ## License
 
