@@ -1,5 +1,3 @@
-# Spotify RPM Packager
-
 A tool that automates the creation of RPM packages for Spotify. It downloads the latest Spotify release from debian repository, applies necessary adjustments for system compatibility, and bundles everything into a clean RPM package ready for installation on RPM-based Linux distributions such as Fedora and RHEL derivatives.
 
 Includes a repository web server for automatic Spotify updates.
@@ -28,12 +26,31 @@ This package includes enhancements and fixes compared to the official .DEB:
 
 
 ### Supported Architectures
+
+#### Container Architectures
+
+Note: The container supports other architectures, but the generated .RPM is x86_64 only.
+
 | Architecture | Available | Tag |
 | :----: | :----: | ---- |
 | amd64 | ✅ | latest |
 | arm64 | ✅ | latest |
 | ppc64le | ✅ | latest |
 | s390x | ✅ | latest |
+
+#### Non-x86_64 architecture
+
+Note: If the host system is not x86_64, it is necessary to install the `qemu-user-static-x86` binary.
+
+Examples:
+
+Debian/Ubuntu:
+
+`sudo apt update && sudo apt install qemu-user-static`
+
+Fedora:
+
+`sudo dnf install qemu-user-static-x86`
 
 ## Usage
 ### Compose
