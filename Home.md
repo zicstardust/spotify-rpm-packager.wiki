@@ -68,6 +68,7 @@ services:
     volumes:
       - <path to Repository/RPMs output>:/data
       - <path to GPG key>:/gpg-key #Required to backup generate GPG key
+      #- <path to logs>:/logs #Opcional
 ```
 
 ### Environment variables
