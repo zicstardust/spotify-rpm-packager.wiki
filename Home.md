@@ -131,6 +131,8 @@ Recommended to use a proxy with https.
 [spotify]
 name=Spotify Unofficial Repository - Stable - x86_64
 baseurl=http://127.0.0.1/$releasever/x86_64/stable
+#username=REPO_USER
+#password=REPO_PASSWORD
 enabled=1
 gpgcheck=1
 gpgkey=http://127.0.0.1/gpg
