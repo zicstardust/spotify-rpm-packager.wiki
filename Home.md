@@ -90,6 +90,8 @@ services:
 | `BUILTIN_FFMPEG` | Built-in FFMPEG Libraries | `true` | |
 | `PORT` | Repository Web Server Port  | `80` | |
 | `SERVER_NAME` | Restrict web server hostname | | `spotify.exemple.com` |
+| `REPO_USER` | Authentication Repository - User | | |
+| `REPO_PASSWORD` | Authentication Repository - Password | | |
 | `LOG_DEBUG` | Verbose log  | `false` | |
 | `ENTERPRISE_LINUX_BACKEND` | Backend RPM build to EL builds  | `alma` | [Look at the set ENTERPRISE_LINUX_BACKEND section](#set-enterprise_linux_backend) |
 
