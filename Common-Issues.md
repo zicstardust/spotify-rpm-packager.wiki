@@ -11,13 +11,6 @@ sudo dnf install epel-release
 
 Enable built-in FFMPEG Libraries on RPM build (`BUILTIN_FFMPEG`=true)
 
-## Alternative:
-- Enable [rpmfusion-free](https://rpmfusion.org/Configuration)
-- Install compat-ffmpeg4 and ffmpeg-libs:
-```sh
-sudo dnf install compat-ffmpeg4 ffmpeg-libs --allowerasing
-```
-
 # No themed window bar in the GNOME desktop environment on Wayland
 
 To fix this, add the following lines to the Flag file:
