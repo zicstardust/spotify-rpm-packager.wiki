@@ -1,9 +1,6 @@
-
-## Usage Repository Web Server
-
 Recommended to use a proxy with https.
 
-### .repo File Exemple (with GPG)
+# .repo File Exemple (with GPG)
 
 `/etc/yum.repos.d/spotify.repo`
 ``` conf
@@ -45,7 +42,7 @@ gpgcheck=1
 gpgkey=http://127.0.0.1/gpg
 ```
 
-### Install from repository:
+# Install from repository:
 
 ```bash
 sudo dnf install spotify-client
