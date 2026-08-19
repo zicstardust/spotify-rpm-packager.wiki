@@ -1,6 +1,4 @@
-## Common Issues
-
-### Dependencies not found in EL 10 (RHEL, Almalinux, Oracle Linux, Rocky Linux, etc)
+# Dependencies not found in EL 10 (RHEL, Almalinux, Oracle Linux, Rocky Linux, etc)
 
 
 It is necessary to activate the EPEL repository.
@@ -9,18 +7,18 @@ It is necessary to activate the EPEL repository.
 sudo dnf install epel-release
 ```
 
-### Local files don't play
+# Local files don't play
 
 Enable built-in FFMPEG Libraries on RPM build (`BUILTIN_FFMPEG`=true)
 
-#### Alternative:
+## Alternative:
 - Enable [rpmfusion-free](https://rpmfusion.org/Configuration)
 - Install compat-ffmpeg4 and ffmpeg-libs:
 ```sh
 sudo dnf install compat-ffmpeg4 ffmpeg-libs --allowerasing
 ```
 
-### No themed window bar in the GNOME desktop environment on Wayland
+# No themed window bar in the GNOME desktop environment on Wayland
 
 To fix this, add the following lines to the Flag file:
 
@@ -30,7 +28,7 @@ To fix this, add the following lines to the Flag file:
 --disable-features=UseOzonePlatform
 ```
 
-### Incorrect device scaling factor
+# Incorrect device scaling factor
 
 Add `--force-device-scale-factor` to the flags file. Default value is `1`.
 
