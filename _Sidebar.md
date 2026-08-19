@@ -1,2 +1,4 @@
- - [Home](https://github.com/zicstardust/spotify-rpm-packager/wiki)
- - [Container Usage](https://github.com/zicstardust/spotify-rpm-packager/wiki/Container-Usage)
+- [Home](https://github.com/zicstardust/spotify-rpm-packager/wiki)
+- [Container Usage](https://github.com/zicstardust/spotify-rpm-packager/wiki/Container-Usage)
+- - [Environment Variables](https://github.com/zicstardust/spotify-rpm-packager/wiki/Environment-Variables)
+- - [Web Repository](https://github.com/zicstardust/spotify-rpm-packager/wiki/Usage-Repository-Web-Server)
