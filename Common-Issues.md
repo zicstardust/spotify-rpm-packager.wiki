@@ -9,7 +9,11 @@ sudo dnf install epel-release
 
 # Local files don't play
 
-Enable built-in FFMPEG Libraries on RPM build (`BUILTIN_FFMPEG`=true)
+Enable built-in FFMPEG Libraries on container
+
+```yml
+BUILTIN_FFMPEG: true
+```
 
 # No themed window bar in the GNOME desktop environment on Wayland
 
