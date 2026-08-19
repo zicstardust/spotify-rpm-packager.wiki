@@ -68,7 +68,7 @@ services:
     volumes:
       - <path to Repository/RPMs output>:/data
       - <path to GPG key>:/gpg-key #Required to backup generate GPG key
-      - <path to logs>:/logs
+      #- <path to logs>:/logs #Nginx logs - Opcional
 ```
 
 ### Environment variables
@@ -78,7 +78,7 @@ services:
 | `TZ` | Set Timezone | | |
 | `PUID` | Set UID | 1000 | |
 | `PGID` | Set GID | 1000 | |
-| `INTERVAL` | Set the interval to check for updates and generate the next RPM. | `1d` | `1d - 1 day`<br/>`10m - 10 minutes`<br/>`1w - 1 week`<br/>`65s - 65 seconds` |
+| `INTERVAL` | Set the interval to check for updates and generate the next RPM. | `1d` | `1d - 1 day`<br/>`10m - 10 minutes`<br/>`1w - 1 week`<br/>`65s - 65 seconds`<br/>`false - exit container after build` |
 | `DISABLE_WEB_SERVER` | Disable web server repository | `false` | |
 | `KEEP_VERSIONS` | Number of RPM versions saved. If value is `0`, keep all | `2` | |
 | `BUILD` | Set for which distros the RPM will be generated. Separated by `,` | `el10` | [Look at the set BUILD section](#set-build) |
