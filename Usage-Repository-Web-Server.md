@@ -1,8 +1,8 @@
 Recommended to use a proxy with https.
 
-# .repo File Exemple (with GPG)
+# Create file manually
 
-`/etc/yum.repos.d/spotify.repo`
+`/etc/yum.repos.d/spotify-unofficial.repo`
 ``` conf
 [spotify]
 name=Spotify Unofficial Repository - Stable - x86_64
@@ -12,6 +12,7 @@ baseurl=http://127.0.0.1/$releasever/x86_64/stable
 enabled=1
 gpgcheck=1
 gpgkey=http://127.0.0.1/gpg
+#gpgkey=http://REPO_USER:REPO_PASSWORD@127.0.0.1/gpg
 
 [spotify-testing]
 name=Spotify Unofficial Repository - Testing - x86_64
@@ -21,6 +22,7 @@ baseurl=http://127.0.0.1/$releasever/x86_64/testing
 enabled=0
 gpgcheck=1
 gpgkey=http://127.0.0.1/gpg
+#gpgkey=http://REPO_USER:REPO_PASSWORD@127.0.0.1/gpg
 
 [spotify-source]
 name=Spotify Unofficial Repository - Stable - Source
@@ -30,6 +32,7 @@ baseurl=http://127.0.0.1/$releasever/source/stable
 enabled=0
 gpgcheck=1
 gpgkey=http://127.0.0.1/gpg
+#gpgkey=http://REPO_USER:REPO_PASSWORD@127.0.0.1/gpg
 
 
 [spotify-testing-source]
@@ -40,6 +43,7 @@ baseurl=http://127.0.0.1/$releasever/source/testing
 enabled=0
 gpgcheck=1
 gpgkey=http://127.0.0.1/gpg
+#gpgkey=http://REPO_USER:REPO_PASSWORD@127.0.0.1/gpg
 ```
 
 # Install from repository:
