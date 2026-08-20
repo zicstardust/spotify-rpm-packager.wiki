@@ -6,11 +6,6 @@ No. Due to the glibc version, Spotify requires a newer version. If you are using
 
 It is necessary to activate the EPEL repository.
 
-
-# Dependencies not found in EL 10 (RHEL, Almalinux, Oracle Linux, Rocky Linux, etc)
-
-It is necessary to activate the EPEL repository.
-
 ```sh
 sudo dnf install epel-release
 ```
