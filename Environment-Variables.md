@@ -14,7 +14,7 @@
 | `GPG_NAME` | Your GPG key Name | | [Look at the GPG Sign section](#gpg-sign) |
 | `GPG_EMAIL` | Your GPG key E-mail | | [Look at the GPG Sign section](#gpg-sign) |
 | `BUILD` | Set for which distros the RPM will be generated. Separated by `,` | `el10` | [Look at the set BUILD section](#set-build) |
-| `KEEP_VERSIONS` | Number of RPM versions saved. If value is `0`, keep all | `2` | |
+| `KEEP_VERSIONS` | Number of RPM versions saved | `2` | `0` - keep all<br/>`1` - keep last .RPM<br/>`6` - keep last 6 .RPM |
 | `STABLE_BUILDS` | RPM Spotify Stable builds | `true` | |
 | `TESTING_BUILDS` | RPM Spotify Testing builds | `false` | |
 | `SRPMS_BUILDS` | SRPMS builds | `false` | |
