@@ -1,5 +1,13 @@
+# Does it work on Enterprise Linux 8 or 9?
+
+No. Due to the glibc version, Spotify requires a newer version. If you are using Enterprise Linux, use version 10 or higher.
+
 # Dependencies not found in EL 10 (RHEL, Almalinux, Oracle Linux, Rocky Linux, etc)
 
+It is necessary to activate the EPEL repository.
+
+
+# Dependencies not found in EL 10 (RHEL, Almalinux, Oracle Linux, Rocky Linux, etc)
 
 It is necessary to activate the EPEL repository.
 
