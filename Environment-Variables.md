@@ -19,7 +19,7 @@
 | `TESTING_BUILDS` | RPM Spotify Testing builds | `false` | |
 | `SRPMS_BUILDS` | SRPMS builds | `false` | |
 | `BUILTIN_FFMPEG` | Built-in FFMPEG Libraries | `true` | |
-| `LOG_LEVEL` | Log Level  | `info` | `info`, `file`, `all` |
+| `LOG_LEVEL` | Log Level  | `info` | `info`<br/>`file`<br/>`all` |
 | `ENTERPRISE_LINUX_BACKEND` | Backend RPM build to EL builds  | `alma` | [Look at the set ENTERPRISE_LINUX_BACKEND section](#set-enterprise_linux_backend) |
 
 # Web Repository configuration
