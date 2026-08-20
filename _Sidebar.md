@@ -7,4 +7,4 @@
     * [Web Repository](https://github.com/zicstardust/spotify-rpm-packager/wiki/Usage-Repository-Web-Server)
   * **Usage Package**
     * [Usage flags and environment variables persistent](https://github.com/zicstardust/spotify-rpm-packager/wiki/Usage-flags-and-environment-variables-persistent)
-    * [Common Issues](https://github.com/zicstardust/spotify-rpm-packager/wiki/Common-Issues)
+    * [Common Issues and FAQ](https://github.com/zicstardust/spotify-rpm-packager/wiki/Common-Issues-and-FAQ)
