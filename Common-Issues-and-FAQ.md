@@ -4,8 +4,10 @@ No. Due to the glibc version, Spotify requires a newer version. If you are using
 
 # Does it work on AArch64?
 
-The Spotify client does not have a native AArch64 build for Linux.
+The Spotify client does not have a native AArch64 binary for Linux.
+
 It should work with an emulator (BOX64 or FEX), but this has not been tested.
+
 Currently, this container does not generate AArch64 RPMs.
 
 However, the container is compatible with AArch64, and it is possible to generate x86_64 RPMs using an AArch64 device. [See more.](https://github.com/zicstardust/spotify-rpm-packager/wiki/Container-Info#non-x86_64-architecture)
