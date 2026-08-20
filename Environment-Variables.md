@@ -10,7 +10,7 @@
 
 | Variable | Function | Default | Exemple |
 | :----: | --- | --- | --- |
-| `INTERVAL` | Set the interval to check for updates and generate the next RPM. | `1d` | `1d - 1 day`<br/>`10m - 10 minutes`<br/>`1w - 1 week`<br/>`65s - 65 seconds`<br/>`false - exit container after build` |
+| `INTERVAL` | Set the interval to check for updates and generate the next RPM. | `1d` | `1d` - 1 day<br/>`10m` - 10 minutes<br/>`1w` - 1 week<br/>`65s` - 65 seconds<br/>`false` - exit container after build |
 | `GPG_NAME` | Your GPG key Name | | [Look at the GPG Sign section](#gpg-sign) |
 | `GPG_EMAIL` | Your GPG key E-mail | | [Look at the GPG Sign section](#gpg-sign) |
 | `BUILD` | Set for which distros the RPM will be generated. Separated by `,` | `el10` | [Look at the set BUILD section](#set-build) |
