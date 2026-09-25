@@ -2,7 +2,7 @@
 
 | Tag | Description |
 | :----: |--- |
-| [`latest`](https://github.com/zicstardust/spotify-rpm-packager/blob/main/dockerfile) | Default Tag |
+| [`latest`](https://github.com/zicstardust/spotify-rpm-packager/blob/main/Dockerfile) | Default Tag |
 
 
 # Registries
