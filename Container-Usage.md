@@ -12,8 +12,8 @@ services:
       - 80:80
     volumes:
       - <path to Repository/RPMs output>:/data
-      - <path to GPG key>:/gpg-key #Required to backup generate GPG key
-      #- <path to logs>:/logs #Nginx logs - Opcional
+      - <path to GPG key>:/gpg-key #If usage GPG signing
+      - <path to logs>:/logs #Logs - Opcional
 ```
 # Environment Variables
 [See Environment Variables](https://github.com/zicstardust/spotify-rpm-packager/wiki/Environment-Variables)
