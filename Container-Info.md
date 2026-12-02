@@ -16,14 +16,11 @@
 
 ## Container Architectures
 
-Note: The container supports other architectures, but the generated .RPM is x86_64 only.
+Note: Generated .RPM is x86_64 only.
 
 | Architecture | Available | Tag |
 | :----: | :----: | ---- |
 | amd64 | ✅ | latest |
-| arm64 | ✅ | latest |
-| ppc64le | ✅ | latest |
-| s390x | ✅ | latest |
 
 ## Non-x86_64 architecture
 
